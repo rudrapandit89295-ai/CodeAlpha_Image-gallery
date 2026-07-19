@@ -1,2 +1,2 @@
 # CodeAlpha_Image-gallery
-mage Gallery: A responsive image gallery built with HTML, CSS, and JavaScript featuring category filters, hover animations, lightbox preview, and next/previous image navigation.
+Image Gallery: A responsive image gallery built with HTML, CSS, and JavaScript featuring category filters, hover animations, lightbox preview, and next/previous image navigation.
